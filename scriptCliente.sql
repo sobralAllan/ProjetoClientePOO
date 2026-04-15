@@ -14,3 +14,6 @@ select * from cliente;
 insert into cliente(codigo, nome, telefone,
                         dtNascimento, endereco) values('','$nome','$telefone',
                         '$dtNascimento', '$endereco');
+                        
+                        
+select * from cliente;
